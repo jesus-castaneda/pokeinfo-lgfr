@@ -1,0 +1,14 @@
+# Ignore node modules and build artifacts
+frontend/node_modules
+frontend/dist
+
+# Ignore Python specific files
+venv
+__pycache__
+*.pyc
+
+# Ignore the actual database or scraper since they aren't needed for the static page to run
+*.db
+scraper.py
+export_json.py
+main.py

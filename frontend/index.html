@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LeafGreen Pokédex</title>
+  <link rel="stylesheet" href="./style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <header class="sticky-header">
+    <div class="header-content">
+      <h1>LeafGreen Pokédex</h1>
+      <div class="search-container">
+        <div class="autocomplete-wrapper">
+          <input type="text" id="pokemon-search" class="pokemon-search-input" placeholder="Search a Pokémon..."
+            autocomplete="off">
+          <div id="autocomplete-list" class="autocomplete-list hidden"></div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="app" class="app-content">
+    <div id="loading" class="loading hidden">Loading data...</div>
+
+    <div id="pokedex-entry" class="pokedex-entry hidden">
+      <!-- Profile Section -->
+      <section class="profile-section card glass">
+        <div class="sprite-container">
+          <img id="pokemon-sprite" src="" alt="Pokemon Sprite" />
+        </div>
+        <div class="info-container">
+          <h2 id="pokemon-name" class="pokemon-name"></h2>
+          <div id="pokemon-types" class="pokemon-types">
+            <!-- Dynamically populated -->
+          </div>
+        </div>
+      </section>
+
+      <!-- Weaknesses Section -->
+      <section class="weaknesses-section card glass">
+        <h3>Defensive Typing</h3>
+        <div id="weaknesses-grid" class="weaknesses-grid">
+          <!-- Dynamically populated -->
+        </div>
+      </section>
+
+      <!-- Moves Section -->
+      <section class="moves-section">
+        <div class="moves-column">
+          <h3>Level Up Moves</h3>
+          <div id="level-up-moves" class="moves-list card glass">
+            <!-- Dynamically populated -->
+          </div>
+        </div>
+        <div class="moves-column">
+          <h3>TM / HM / Tutor</h3>
+          <div id="other-moves" class="moves-list card glass">
+            <!-- Dynamically populated -->
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+  <script type="module" src="./main.js"></script>
+</body>
+
+</html>
